@@ -1,1 +1,7 @@
 body{font-family:sans-serif;line-height:1.7;margin:0;color:#222}header,footer{background:#fff7ed;padding:16px}main{max-width:760px;margin:auto;padding:20px}nav a{margin-right:12px}.card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:12px 0}a{color:#9a3412}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px}
+body{background:#fffdf8}
+.hero{background-size:cover;background-position:center right;border-radius:16px;min-height:300px;display:flex;align-items:center;margin:4px 0 20px;overflow:hidden}
+.hero-text{padding:28px;max-width:46%}
+.hero h1{font-size:2rem;margin:0 0 8px;color:#5b3a29;letter-spacing:.04em}
+.hero-sub{margin:0;color:#7c5a44;font-weight:bold}
+@media(max-width:640px){.hero{min-height:220px;background-position:72% center}.hero-text{max-width:62%;padding:18px;background:rgba(255,250,240,.72);border-radius:12px;margin-left:10px}.hero h1{font-size:1.45rem}}
