@@ -5,3 +5,13 @@ body{background:#fffdf8}
 .hero h1{font-size:2rem;margin:0 0 8px;color:#5b3a29;letter-spacing:.04em}
 .hero-sub{margin:0;color:#7c5a44;font-weight:bold}
 @media(max-width:640px){.hero{min-height:220px;background-position:72% center}.hero-text{max-width:62%;padding:18px;background:rgba(255,250,240,.72);border-radius:12px;margin-left:10px}.hero h1{font-size:1.45rem}}
+
+.card{overflow:hidden;background:#fff}
+.thumb{display:block;background-size:cover;background-position:center;background-color:#f3e7d7}
+.card .thumb{margin:-16px -16px 12px;aspect-ratio:2.4/1}
+.article-hero{aspect-ratio:2.4/1;border-radius:16px;margin:0 0 18px}
+.cat-item{list-style:none;display:flex;align-items:center;gap:12px;margin:10px 0}
+.cat-thumb{flex:0 0 128px;aspect-ratio:2.4/1;border-radius:10px}
+.search-item{display:flex;align-items:center;gap:12px}
+.search-thumb{flex:0 0 128px;aspect-ratio:2.4/1;border-radius:10px}
+@media(max-width:640px){.cat-thumb,.search-thumb{flex-basis:96px}}
