@@ -15,3 +15,6 @@ body{background:#fffdf8}
 .search-item{display:flex;align-items:center;gap:12px}
 .search-thumb{flex:0 0 128px;aspect-ratio:2.4/1;border-radius:10px}
 @media(max-width:640px){.cat-thumb,.search-thumb{flex-basis:96px}}
+.pr-box{border:1px solid #e7c9a9;background:#fff7ed;border-radius:12px;padding:14px 16px;margin:18px 0}
+.pr-box .pr-label{display:inline-block;background:#9a3412;color:#fff;font-size:.75rem;font-weight:bold;border-radius:6px;padding:2px 8px;margin-bottom:8px}
+.pr-box p{margin:6px 0}
